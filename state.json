@@ -1,25 +1,70 @@
 {
- "date": "2026-11-27",
+ "date": "2026-11-30",
  "sent": {
-  "ALII": [
+  "AYAM": [
+   "Breakout",
+   "SuperTrend",
+   "Volume"
+  ],
+  "BBSS": [
    "Naik",
    "Volume"
   ],
-  "BRMS": [
-   "Naik",
+  "BMRI": [
+   "Breakout",
    "Volume"
   ],
-  "BRPT": [
+  "BREN": [
+   "Breakout",
    "Naik",
+   "SuperTrend",
    "Volume"
   ],
   "BUMI": [
    "Breakout",
    "Naik",
+   "SuperTrend"
+  ],
+  "DGIK": [
+   "Breakout",
    "Volume"
   ],
   "DKHH": [
    "Naik",
+   "Volume"
+  ],
+  "ENRG": [
+   "Breakout",
+   "Naik",
+   "SuperTrend",
+   "Volume"
+  ],
+  "EXCL": [
+   "Breakout",
+   "Naik",
+   "SuperTrend",
+   "Volume"
+  ],
+  "GGRM": [
+   "Breakout",
+   "Naik",
+   "SuperTrend",
+   "Volume"
+  ],
+  "INCO": [
+   "Naik",
+   "Volume"
+  ],
+  "ITMG": [
+   "Breakout",
+   "Volume"
+  ],
+  "KBLV": [
+   "Naik",
+   "Volume"
+  ],
+  "KKGI": [
+   "Breakout",
    "Volume"
   ],
   "MANG": [
@@ -27,11 +72,40 @@
    "Naik",
    "Volume"
   ],
-  "SUPA": [
+  "MAPA": [
    "Breakout",
-   "SuperTrend"
+   "Volume"
   ],
-  "TRIN": [
+  "MDKA": [
+   "Naik",
+   "Volume"
+  ],
+  "MSJA": [
+   "Naik",
+   "Volume"
+  ],
+  "NASI": [
+   "Breakout",
+   "Volume"
+  ],
+  "PART": [
+   "Naik",
+   "Volume"
+  ],
+  "PTRO": [
+   "Naik",
+   "Volume"
+  ],
+  "PWON": [
+   "Breakout",
+   "Naik",
+   "Volume"
+  ],
+  "UNVR": [
+   "Breakout",
+   "Volume"
+  ],
+  "WIFI": [
    "Naik",
    "Volume"
   ]
