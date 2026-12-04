@@ -1,4 +1,36 @@
 {
- "date": "2026-12-03",
- "sent": {}
+ "date": "2026-12-04",
+ "sent": {
+  "FUTR": [
+   "Breakout",
+   "Naik",
+   "Volume"
+  ],
+  "MANG": [
+   "Breakout",
+   "Naik"
+  ],
+  "MMIX": [
+   "Naik",
+   "Volume"
+  ],
+  "MUTU": [
+   "Breakout",
+   "Naik",
+   "SuperTrend",
+   "Volume"
+  ],
+  "OPMS": [
+   "Naik",
+   "Volume"
+  ],
+  "PIPA": [
+   "Naik",
+   "Volume"
+  ],
+  "PYFA": [
+   "Naik",
+   "Volume"
+  ]
+ }
 }
