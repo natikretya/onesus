@@ -1,86 +1,21 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-07",
  "sent": {
-  "BAIK": [
-   "Breakout",
-   "SuperTrend"
-  ],
-  "CSMI": [
-   "Naik",
-   "Volume"
-  ],
-  "FUTR": [
-   "Breakout",
-   "Naik",
-   "Volume"
-  ],
-  "GGRM": [
-   "Breakout",
-   "Volume"
-  ],
-  "GPRA": [
+  "CFIN": [
    "Breakout",
    "Naik",
    "SuperTrend",
    "Volume"
   ],
-  "MANG": [
+  "FUJI": [
    "Breakout",
    "Naik"
   ],
-  "MKAP": [
+  "KDTN": [
    "Breakout",
-   "Volume"
+   "Naik"
   ],
-  "MMIX": [
-   "Naik",
-   "Volume"
-  ],
-  "MUTU": [
-   "Breakout",
-   "Naik",
-   "SuperTrend",
-   "Volume"
-  ],
-  "NAYZ": [
-   "Naik",
-   "Volume"
-  ],
-  "OPMS": [
-   "Naik",
-   "Volume"
-  ],
-  "PCAR": [
-   "Naik",
-   "Volume"
-  ],
-  "PIPA": [
-   "Naik",
-   "Volume"
-  ],
-  "POLA": [
-   "Breakout",
-   "Naik",
-   "SuperTrend",
-   "Volume"
-  ],
-  "PPRI": [
-   "Naik",
-   "Volume"
-  ],
-  "PYFA": [
-   "Naik",
-   "Volume"
-  ],
-  "SMIL": [
-   "Naik",
-   "Volume"
-  ],
-  "TCPI": [
-   "Naik",
-   "Volume"
-  ],
-  "TGUK": [
+  "NEST": [
    "Naik",
    "Volume"
   ]
