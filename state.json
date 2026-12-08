@@ -1,22 +1,38 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "sent": {
-  "CFIN": [
+  "DEWA": [
    "Breakout",
    "Naik",
    "SuperTrend",
    "Volume"
   ],
-  "FUJI": [
-   "Breakout",
-   "Naik"
-  ],
-  "KDTN": [
-   "Breakout",
-   "Naik"
-  ],
-  "NEST": [
+  "DGIK": [
    "Naik",
+   "Volume"
+  ],
+  "DKHH": [
+   "Naik",
+   "Volume"
+  ],
+  "DOID": [
+   "Breakout",
+   "Naik",
+   "Volume"
+  ],
+  "FUTR": [
+   "Breakout",
+   "Naik",
+   "Volume"
+  ],
+  "PART": [
+   "Naik",
+   "Volume"
+  ],
+  "PCAR": [
+   "Breakout",
+   "Naik",
+   "SuperTrend",
    "Volume"
   ]
  }
