@@ -1,36 +1,15 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "sent": {
-  "DEWA": [
+  "HMSP": [
    "Breakout",
-   "Naik",
-   "SuperTrend",
    "Volume"
   ],
-  "DGIK": [
-   "Naik",
-   "Volume"
-  ],
-  "DKHH": [
-   "Naik",
-   "Volume"
-  ],
-  "DOID": [
-   "Breakout",
-   "Naik",
-   "Volume"
-  ],
-  "FUTR": [
-   "Breakout",
+  "NASI": [
    "Naik",
    "Volume"
   ],
   "PART": [
-   "Naik",
-   "Volume"
-  ],
-  "PCAR": [
-   "Breakout",
    "Naik",
    "SuperTrend",
    "Volume"
