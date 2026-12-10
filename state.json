@@ -1,17 +1,36 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "sent": {
-  "HMSP": [
+  "ASLI": [
+   "Naik",
+   "Volume"
+  ],
+  "COIN": [
+   "Naik",
+   "Volume"
+  ],
+  "CSMI": [
+   "Naik",
+   "Volume"
+  ],
+  "HEAL": [
+   "Naik",
+   "Volume"
+  ],
+  "IATA": [
+   "Naik",
+   "Volume"
+  ],
+  "KDTN": [
    "Breakout",
-   "Volume"
+   "Naik"
   ],
-  "NASI": [
+  "TEBE": [
    "Naik",
    "Volume"
   ],
-  "PART": [
+  "VOKS": [
    "Naik",
-   "SuperTrend",
    "Volume"
   ]
  }
