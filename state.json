@@ -1,46 +1,4 @@
 {
- "date": "2026-12-14",
- "sent": {
-  "ACES": [
-   "Breakout",
-   "Volume"
-  ],
-  "ASPR": [
-   "Breakout",
-   "Naik",
-   "Volume"
-  ],
-  "BAJA": [
-   "Naik",
-   "Volume"
-  ],
-  "DOID": [
-   "Naik",
-   "Volume"
-  ],
-  "FUJI": [
-   "Naik",
-   "Volume"
-  ],
-  "KDTN": [
-   "Breakout",
-   "Naik"
-  ],
-  "MINA": [
-   "Naik",
-   "Volume"
-  ],
-  "NASI": [
-   "Naik",
-   "Volume"
-  ],
-  "NEST": [
-   "Naik",
-   "Volume"
-  ],
-  "POLA": [
-   "Naik",
-   "Volume"
-  ]
- }
+ "date": "2026-12-15",
+ "sent": {}
 }
