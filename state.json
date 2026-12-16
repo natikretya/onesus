@@ -1,4 +1,31 @@
 {
  "date": "2026-12-16",
- "sent": {}
+ "sent": {
+  "ASPR": [
+   "Breakout",
+   "Volume"
+  ],
+  "DEWI": [
+   "Breakout",
+   "Naik",
+   "Volume"
+  ],
+  "FILM": [
+   "Naik",
+   "SuperTrend",
+   "Volume"
+  ],
+  "INDO": [
+   "Breakout",
+   "SuperTrend"
+  ],
+  "INPS": [
+   "Naik",
+   "Volume"
+  ],
+  "KDTN": [
+   "Breakout",
+   "Naik"
+  ]
+ }
 }
