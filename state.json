@@ -14,8 +14,18 @@
    "Naik",
    "Volume"
   ],
+  "MGLV": [
+   "Naik",
+   "SuperTrend"
+  ],
+  "PICO": [
+   "Naik",
+   "Volume"
+  ],
   "RATU": [
    "Breakout",
+   "Naik",
+   "SuperTrend",
    "Volume"
   ]
  }
