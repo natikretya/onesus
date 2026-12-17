@@ -1,31 +1,22 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "sent": {
-  "ASPR": [
-   "Breakout",
+  "AIMS": [
+   "Naik",
    "Volume"
   ],
-  "DEWI": [
-   "Breakout",
+  "DOID": [
    "Naik",
    "Volume"
   ],
   "FILM": [
-   "Naik",
-   "SuperTrend",
-   "Volume"
-  ],
-  "INDO": [
    "Breakout",
-   "SuperTrend"
-  ],
-  "INPS": [
    "Naik",
    "Volume"
   ],
-  "KDTN": [
+  "RATU": [
    "Breakout",
-   "Naik"
+   "Volume"
   ]
  }
 }
