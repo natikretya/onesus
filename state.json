@@ -1,11 +1,7 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "sent": {
-  "AIMS": [
-   "Naik",
-   "Volume"
-  ],
-  "DOID": [
+  "BBHI": [
    "Naik",
    "Volume"
   ],
@@ -14,18 +10,26 @@
    "Naik",
    "Volume"
   ],
-  "MGLV": [
+  "KBLV": [
    "Naik",
-   "SuperTrend"
+   "Volume"
   ],
-  "PICO": [
+  "MINA": [
+   "Breakout",
+   "Naik",
+   "Volume"
+  ],
+  "RAJA": [
    "Naik",
    "Volume"
   ],
   "RATU": [
    "Breakout",
    "Naik",
-   "SuperTrend",
+   "Volume"
+  ],
+  "VKTR": [
+   "Naik",
    "Volume"
   ]
  }
