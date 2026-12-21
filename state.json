@@ -1,58 +1,35 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "sent": {
-  "BBHI": [
+  "ARKO": [
    "Naik",
    "Volume"
   ],
-  "BBRI": [
+  "COCO": [
    "Naik",
    "Volume"
   ],
-  "BUVA": [
+  "IMPC": [
    "Naik",
    "Volume"
   ],
-  "FILM": [
-   "Breakout",
+  "PANI": [
    "Naik",
    "Volume"
   ],
-  "GULA": [
-   "Breakout",
-   "Volume"
-  ],
-  "INDO": [
-   "Breakout",
-   "Volume"
-  ],
-  "KBLV": [
-   "Naik",
-   "Volume"
-  ],
-  "KLBF": [
-   "Naik",
-   "Volume"
-  ],
-  "MGLV": [
-   "Naik",
-   "Volume"
-  ],
-  "MINA": [
-   "Breakout",
-   "Naik",
-   "Volume"
-  ],
-  "RAJA": [
+  "PICO": [
    "Naik",
    "Volume"
   ],
   "RATU": [
    "Breakout",
-   "Naik",
    "Volume"
   ],
-  "VKTR": [
+  "SRTG": [
+   "Breakout",
+   "Volume"
+  ],
+  "TKIM": [
    "Naik",
    "Volume"
   ]
