@@ -1,35 +1,32 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "sent": {
-  "ARKO": [
+  "ASPR": [
    "Naik",
    "Volume"
   ],
-  "COCO": [
+  "BSML": [
    "Naik",
    "Volume"
   ],
-  "IMPC": [
-   "Naik",
-   "Volume"
+  "IDEA": [
+   "Breakout",
+   "Naik"
   ],
-  "PANI": [
-   "Naik",
-   "Volume"
-  ],
-  "PICO": [
+  "PTRO": [
    "Naik",
    "Volume"
   ],
   "RATU": [
    "Breakout",
+   "Naik",
    "Volume"
   ],
-  "SRTG": [
-   "Breakout",
+  "SINI": [
+   "Naik",
    "Volume"
   ],
-  "TKIM": [
+  "TRUK": [
    "Naik",
    "Volume"
   ]
