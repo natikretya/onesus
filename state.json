@@ -5,9 +5,14 @@
    "Naik",
    "Volume"
   ],
+  "CLEO": [
+   "Naik",
+   "Volume"
+  ],
   "IDEA": [
    "Breakout",
-   "Naik"
+   "Naik",
+   "Volume"
   ],
   "PKPK": [
    "Naik",
@@ -15,7 +20,8 @@
   ],
   "POLA": [
    "Breakout",
-   "Naik"
+   "Naik",
+   "Volume"
   ],
   "PSKT": [
    "Naik",
@@ -27,6 +33,10 @@
   ],
   "RATU": [
    "Breakout",
+   "Volume"
+  ],
+  "SINI": [
+   "Naik",
    "Volume"
   ],
   "TRUK": [
