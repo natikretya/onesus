@@ -1,11 +1,7 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "sent": {
-  "ASPR": [
-   "Naik",
-   "Volume"
-  ],
-  "BSML": [
+  "AREA": [
    "Naik",
    "Volume"
   ],
@@ -13,21 +9,29 @@
    "Breakout",
    "Naik"
   ],
+  "PKPK": [
+   "Naik",
+   "Volume"
+  ],
+  "POLA": [
+   "Breakout",
+   "Naik"
+  ],
+  "PSKT": [
+   "Naik",
+   "Volume"
+  ],
   "PTRO": [
    "Naik",
    "Volume"
   ],
   "RATU": [
    "Breakout",
-   "Naik",
-   "Volume"
-  ],
-  "SINI": [
-   "Naik",
    "Volume"
   ],
   "TRUK": [
    "Naik",
+   "SuperTrend",
    "Volume"
   ]
  }
