@@ -1,43 +1,34 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "sent": {
-  "DGNS": [
+  "AREA": [
    "Naik",
    "Volume"
   ],
-  "FILM": [
+  "CLEO": [
    "Naik",
    "Volume"
   ],
-  "IDEA": [
-   "Breakout",
-   "Naik"
-  ],
-  "PCAR": [
-   "Naik",
-   "Volume"
-  ],
-  "PICO": [
-   "Naik",
-   "Volume"
-  ],
-  "POLA": [
+  "DEWI": [
    "Breakout",
    "Naik",
    "Volume"
   ],
-  "PTRO": [
+  "MSTI": [
    "Naik",
    "SuperTrend",
    "Volume"
   ],
-  "SINI": [
-   "Naik",
-   "SuperTrend",
+  "SMSM": [
+   "Breakout",
    "Volume"
   ],
-  "SSMS": [
-   "Naik",
+  "ULTJ": [
+   "Breakout",
+   "Volume"
+  ],
+  "WIIM": [
+   "Breakout",
    "Volume"
   ]
  }
