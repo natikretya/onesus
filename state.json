@@ -1,34 +1,34 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "sent": {
-  "AREA": [
-   "Naik",
-   "Volume"
-  ],
-  "CLEO": [
-   "Naik",
-   "Volume"
-  ],
-  "DEWI": [
-   "Breakout",
-   "Naik",
-   "Volume"
-  ],
-  "MSTI": [
+  "ASPI": [
    "Naik",
    "SuperTrend",
    "Volume"
   ],
-  "SMSM": [
-   "Breakout",
+  "HUMI": [
+   "Naik",
    "Volume"
   ],
-  "ULTJ": [
-   "Breakout",
+  "IDEA": [
+   "Naik",
    "Volume"
   ],
-  "WIIM": [
+  "IRSX": [
+   "Naik",
+   "Volume"
+  ],
+  "POLA": [
    "Breakout",
+   "Naik"
+  ],
+  "TAPG": [
+   "Breakout",
+   "Naik",
+   "Volume"
+  ],
+  "TPIA": [
+   "Naik",
    "Volume"
   ]
  }
